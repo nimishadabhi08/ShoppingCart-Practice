@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Sona",
+      "email": "sona3@gmail.com",
+      "password": "sona123"
+    }
+  ],
+  "product": [
+    {
+      "id": "p1",
+      "name": "laptop",
+      "price": 500000
+    },
+    {
+      "id": "p2",
+      "name": "smartWatch",
+      "price": 28000
+    }
+  ],
+  "cart": [
+    {
+      "id": "p1",
+      "name": "laptop",
+      "price": 500000
+    },
+    {
+      "id": "p2",
+      "name": "smartWatch",
+      "price": 28000
+    }
+  ]
+}

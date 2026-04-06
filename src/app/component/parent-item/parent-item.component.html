@@ -1,0 +1,5 @@
+<div class="border p-4 rounded-lg shadow hover:shadow-lg transition flex flex-col">
+<h3 class="text-lg  font-semibold mb-1">{{product.name}}</h3>
+<p class="text-gray-700 mb-2">{{product.price}}</p>
+<button class="bg-blue-600 text-black rounded hover:bg-blue-300" (click)="add.emit(product)">ADD</button>
+</div>
